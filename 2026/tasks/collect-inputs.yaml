@@ -12,7 +12,7 @@ inputs:
   - name: aoc-inputs-write
   - name: mattcl
   - name: lanjian
-  # - name: kcen
+  - name: kcen
 
 outputs:
   - name: aoc-inputs-write

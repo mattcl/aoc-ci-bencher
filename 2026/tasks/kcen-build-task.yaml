@@ -2,9 +2,8 @@ platform: linux
 image_resource:
   type: registry-image
   source:
-    # TODO: Consider updating aoc-bencher to Debian trixie (so this #just_works on nim 2.2.4)
-    repository: nimlang/nim
-    tag: 2.2.4-ubuntu-slim
+    repository: flushy/odin
+    tag: dev-2026-11a
 
 inputs:
   - name: ci

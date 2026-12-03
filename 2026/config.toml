@@ -20,3 +20,11 @@ location = "lanjian"
 language = "rust"
 input_cmd = "ci/scripts/input_path.sh"
 entrypoint = "lanjian-aoc run"
+
+[participants.kcen]
+username = "kcen"
+repo = "https://github.com/kcen/aoc2026"
+location = "kcen"
+language = "odin"
+input_cmd = "ci/scripts/input_path.sh"
+entrypoint = "kcen-aoc"
